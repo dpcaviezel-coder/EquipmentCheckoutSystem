@@ -1,0 +1,56 @@
+[
+  {
+    "RecordID": 111111,
+    "RecordName": "Engineering Laptop Checkout",
+    "Employee": {
+      "Id": 1010,
+      "Name": "Reinan Tatsuki",
+      "Department": 9
+    },
+    "Equipment": {
+      "AssetId": 102,
+      "AssetName": "Logitech MX Master 3",
+      "Category": 11,
+      "Condition": 2
+    },
+    "DateCheckedOut": "2026-12-05T00:00:00",
+    "DateReturned": "2026-12-09T00:00:00",
+    "IsReturned": true
+  },
+  {
+    "RecordID": 222222,
+    "RecordName": "Keyboard Assignment",
+    "Employee": {
+      "Id": 2020,
+      "Name": "Haisley Lindon",
+      "Department": 0
+    },
+    "Equipment": {
+      "AssetId": 103,
+      "AssetName": "Corsair K70 Pro",
+      "Category": 10,
+      "Condition": 3
+    },
+    "DateCheckedOut": "2026-12-09T00:00:00",
+    "DateReturned": "0001-01-01T00:00:00",
+    "IsReturned": false
+  },
+  {
+    "RecordID": 333333,
+    "RecordName": "Temporary Laptop Loan",
+    "Employee": {
+      "Id": 3030,
+      "Name": "Eisley Palette",
+      "Department": 12
+    },
+    "Equipment": {
+      "AssetId": 101,
+      "AssetName": "Dell Latitude 5550",
+      "Category": 0,
+      "Condition": 0
+    },
+    "DateCheckedOut": "2026-12-03T00:00:00",
+    "DateReturned": "2026-12-04T00:00:00",
+    "IsReturned": true
+  }
+]

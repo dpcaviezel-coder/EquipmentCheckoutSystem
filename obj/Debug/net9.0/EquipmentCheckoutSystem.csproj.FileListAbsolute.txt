@@ -1,0 +1,14 @@
+C:\Users\dpcav\source\MyProjects\EquipmentCheckoutSystem\EquipmentCheckoutSystem\bin\Debug\net9.0\EquipmentCheckoutSystem.exe
+C:\Users\dpcav\source\MyProjects\EquipmentCheckoutSystem\EquipmentCheckoutSystem\bin\Debug\net9.0\EquipmentCheckoutSystem.deps.json
+C:\Users\dpcav\source\MyProjects\EquipmentCheckoutSystem\EquipmentCheckoutSystem\bin\Debug\net9.0\EquipmentCheckoutSystem.runtimeconfig.json
+C:\Users\dpcav\source\MyProjects\EquipmentCheckoutSystem\EquipmentCheckoutSystem\bin\Debug\net9.0\EquipmentCheckoutSystem.dll
+C:\Users\dpcav\source\MyProjects\EquipmentCheckoutSystem\EquipmentCheckoutSystem\bin\Debug\net9.0\EquipmentCheckoutSystem.pdb
+C:\Users\dpcav\source\MyProjects\EquipmentCheckoutSystem\EquipmentCheckoutSystem\obj\Debug\net9.0\EquipmentCheckoutSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dpcav\source\MyProjects\EquipmentCheckoutSystem\EquipmentCheckoutSystem\obj\Debug\net9.0\EquipmentCheckoutSystem.AssemblyInfoInputs.cache
+C:\Users\dpcav\source\MyProjects\EquipmentCheckoutSystem\EquipmentCheckoutSystem\obj\Debug\net9.0\EquipmentCheckoutSystem.AssemblyInfo.cs
+C:\Users\dpcav\source\MyProjects\EquipmentCheckoutSystem\EquipmentCheckoutSystem\obj\Debug\net9.0\EquipmentCheckoutSystem.csproj.CoreCompileInputs.cache
+C:\Users\dpcav\source\MyProjects\EquipmentCheckoutSystem\EquipmentCheckoutSystem\obj\Debug\net9.0\EquipmentCheckoutSystem.dll
+C:\Users\dpcav\source\MyProjects\EquipmentCheckoutSystem\EquipmentCheckoutSystem\obj\Debug\net9.0\refint\EquipmentCheckoutSystem.dll
+C:\Users\dpcav\source\MyProjects\EquipmentCheckoutSystem\EquipmentCheckoutSystem\obj\Debug\net9.0\EquipmentCheckoutSystem.pdb
+C:\Users\dpcav\source\MyProjects\EquipmentCheckoutSystem\EquipmentCheckoutSystem\obj\Debug\net9.0\EquipmentCheckoutSystem.genruntimeconfig.cache
+C:\Users\dpcav\source\MyProjects\EquipmentCheckoutSystem\EquipmentCheckoutSystem\obj\Debug\net9.0\ref\EquipmentCheckoutSystem.dll
